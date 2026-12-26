@@ -1,6 +1,5 @@
-resource "aws_vpc" "terra_p" {
-  cidr_block = "10.0.0.0/24"
-  tags = {
-    Name = "my_terrvpc"
-  }
+resource "aws_instance" "ec2" {
+ ami = "ami-0edd0480cb423ddb7"
+ instance_type = "t3.micro"
+  
 }
